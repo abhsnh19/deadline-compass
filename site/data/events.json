@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 629,
+  "event_count": 636,
   "events": [
     {
       "acronym": "AMTSO",
@@ -21010,6 +21010,46 @@
       ]
     },
     {
+      "acronym": "AlmadenHacks",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "rD1IRd",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-05",
+      "event_start": "2027-06-05",
+      "event_type": "Hackathon",
+      "id": "discovered-almadenhacks-2027-0cc629a9a3",
+      "indexing": "",
+      "location": "San Jose, California, United States",
+      "mode": "In person",
+      "name": "Almaden Hacks",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://almadenhacks.com/",
+      "topics": [
+        "Student hackathons"
+      ]
+    },
+    {
       "acronym": "AMD Advancing AI",
       "categories": [
         "AI & machine learning"
@@ -21179,7 +21219,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21394,6 +21434,86 @@
       ]
     },
     {
+      "acronym": "Checkpoint",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "r2RIWj",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2027",
+      "event_end": "2027-01-10",
+      "event_start": "2027-01-08",
+      "event_type": "Hackathon",
+      "id": "discovered-checkpoint-2027-09840aeffe",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "Online",
+      "name": "checkpoint 1 — games for good",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://checkpointhacks.org/",
+      "topics": [
+        "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "CJ",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "01xIOo",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-20",
+      "event_start": "2027-03-20",
+      "event_type": "Hackathon",
+      "id": "discovered-cj-2027-f9b7197cda",
+      "indexing": "",
+      "location": "Hà Đông, Hà Nội, Vietnam",
+      "mode": "In person",
+      "name": "checkpoint journeys — hanoi",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://hanoi.checkpointhacks.org/",
+      "topics": [
+        "Student hackathons"
+      ]
+    },
+    {
       "acronym": "COCS",
       "categories": [
         "Data & databases",
@@ -21452,7 +21572,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "rjZIxn",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21696,6 +21816,46 @@
       "organization_group": "Other",
       "source_basis": "Published via a secondary index",
       "source_url": "https://www.dublinhacx.com/",
+      "topics": [
+        "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "EarthHacks",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "pmyIlv",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2027",
+      "event_end": "2027-01-24",
+      "event_start": "2027-01-23",
+      "event_type": "Hackathon",
+      "id": "discovered-earthhacks-2027-832255bd02",
+      "indexing": "",
+      "location": "San Francisco, California, United States",
+      "mode": "In person",
+      "name": "Earth Hacks 2027",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://earthhacks.dev/",
       "topics": [
         "Student hackathons"
       ]
@@ -22096,7 +22256,7 @@
       "discovery": {
         "discovered_at": "2026-10-10T13:42:25Z",
         "external_id": "0VqIzx",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -22316,6 +22476,46 @@
       "source_url": "https://www.hyphen-hacks.com/",
       "topics": [
         "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "ICBINB",
+      "categories": [
+        "AI & machine learning"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "NeurIPS.cc/2026/Workshop/ICBINB-BIO",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2026",
+      "event_end": "2026-12-10",
+      "event_start": "2026-12-10",
+      "event_type": "Academic conference",
+      "id": "discovered-icbinb-2026-d8f4fc1504",
+      "indexing": "",
+      "location": "Sydney, Australia",
+      "mode": "In person",
+      "name": "I Can’t Believe It’s Not Better (ICBINB): Failure Modes of AI in Biology",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://icbinb-bio.github.io/",
+      "topics": [
+        "Peer-reviewed research"
       ]
     },
     {
@@ -23053,7 +23253,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23511,6 +23711,46 @@
       ]
     },
     {
+      "acronym": "PHH",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "3aDIGP",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2027",
+      "event_end": "2027-02-28",
+      "event_start": "2027-02-27",
+      "event_type": "Hackathon",
+      "id": "discovered-phh-2027-81b823a9e2",
+      "indexing": "",
+      "location": "Lahore, Punjab, Pakistan",
+      "mode": "In person",
+      "name": "Pakistan Hardware Hack 27",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://teenhacks.org/",
+      "topics": [
+        "Student hackathons"
+      ]
+    },
+    {
       "acronym": "PG DATA",
       "categories": [
         "Data & databases",
@@ -23601,7 +23841,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23641,7 +23881,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "0n1IKx",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23813,7 +24053,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23973,7 +24213,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "0PvIqe",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24286,7 +24526,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "rg2I4a",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24326,7 +24566,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24486,7 +24726,7 @@
       "discovery": {
         "discovered_at": "2026-10-03T19:09:46Z",
         "external_id": "wsl.iiitb.ac.in/WebSciX/2026/Conference",
-        "last_seen_at": "2026-10-29T14:24:50Z",
+        "last_seen_at": "2026-11-16T17:05:36Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -24584,6 +24824,46 @@
       "organization_group": "OpenReview",
       "source_basis": "Published via a secondary index",
       "source_url": "https://iscol-meeting.github.io/iscol2026",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
+      "acronym": "LMLL",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-11-16T17:05:36Z",
+        "external_id": "eacl.org/EACL/2027/Workshop/LoResLM",
+        "last_seen_at": "2026-11-16T17:05:36Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-08",
+      "event_start": "2027-03-08",
+      "event_type": "Workshop",
+      "id": "discovered-lmll-2027-d294b1f95c",
+      "indexing": "",
+      "location": "Athens, Greece",
+      "mode": "In person",
+      "name": "The Third Workshop on Language Models for Low-Resource Languages",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://loreslm.github.io/",
       "topics": [
         "Peer-reviewed research"
       ]
