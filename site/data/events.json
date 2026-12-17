@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 642,
+  "event_count": 647,
   "events": [
     {
       "acronym": "AMTSO",
@@ -21027,7 +21027,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21219,7 +21219,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21451,7 +21451,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21491,7 +21491,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21572,7 +21572,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "rjZIxn",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21838,7 +21838,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -22202,6 +22202,46 @@
       "source_url": "https://www.gartner.com/en/conferences/na/data-analytics-us",
       "topics": [
         "Analytics"
+      ]
+    },
+    {
+      "acronym": "GH",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-17T14:25:15Z",
+        "external_id": "34dIqD",
+        "last_seen_at": "2026-12-17T14:25:15Z",
+        "source_id": "hackclub-hackathons",
+        "source_name": "Hack Club Hackathons",
+        "source_url": "https://hackathons.hackclub.com/data"
+      },
+      "edition": "2026",
+      "event_end": "2026-12-27",
+      "event_start": "2026-12-26",
+      "event_type": "Hackathon",
+      "id": "discovered-gh-2026-d7ad80f843",
+      "indexing": "",
+      "location": "Īṭahari̇̄, Province 1, Nepal",
+      "mode": "In person",
+      "name": "Godawari Hacks 2.0",
+      "organization": "Hack Club community",
+      "organization_group": "Other",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://hack.godawari.edu.np/",
+      "topics": [
+        "Student hackathons"
       ]
     },
     {
@@ -23253,7 +23293,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23575,7 +23615,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23768,7 +23808,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23881,7 +23921,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24076,6 +24116,46 @@
       ]
     },
     {
+      "acronym": "SemEval2027",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-17T14:25:15Z",
+        "external_id": "aclweb.org/ACL/2027/Workshop/SemEval_Task-6",
+        "last_seen_at": "2026-12-17T14:25:15Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-08-16",
+      "event_start": "2027-08-16",
+      "event_type": "Academic conference",
+      "id": "discovered-semeval2027-2027-ee31c089c3",
+      "indexing": "",
+      "location": "Kyoto, Japan",
+      "mode": "In person",
+      "name": "SemEval-2027 Task 6: MMCultureQA – Multilingual and Multimodal Culturally Grounded Question Answering",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://mmcultureqa-semeval27.github.io/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "SH",
       "categories": [
         "Open source & community"
@@ -24093,7 +24173,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24276,6 +24356,46 @@
       ]
     },
     {
+      "acronym": "SCL",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-17T14:25:15Z",
+        "external_id": "SCiL/2027/Meeting",
+        "last_seen_at": "2026-12-17T14:25:15Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-07-17",
+      "event_start": "2027-07-17",
+      "event_type": "Academic conference",
+      "id": "discovered-scl-2027-b8d7a749a1",
+      "indexing": "",
+      "location": "Eugene, OR, USA",
+      "mode": "In person",
+      "name": "Society for Computation in Linguistics 2027",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://sites.google.com/utexas.edu/scil2027/home",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "SA",
       "categories": [
         "Data & databases",
@@ -24414,7 +24534,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24646,7 +24766,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-08T19:34:36Z",
+        "last_seen_at": "2026-12-17T14:25:15Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24869,6 +24989,46 @@
       ]
     },
     {
+      "acronym": "EENLP",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-17T14:25:15Z",
+        "external_id": "coling-iccl.org/COLING/2027/Workshop/NLP4Ecology",
+        "last_seen_at": "2026-12-17T14:25:15Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-13",
+      "event_start": "2027-05-13",
+      "event_type": "Workshop",
+      "id": "discovered-eenlp-2027-4697a9894e",
+      "indexing": "",
+      "location": "Macau, China",
+      "mode": "In person",
+      "name": "The 3rd Workshop on Ecology, Environment, and Natural Language Processing",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://nlp4ecology2027.di.unito.it/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "MusIML",
       "categories": [
         "AI & machine learning"
@@ -24984,6 +25144,47 @@
       "organization_group": "OpenReview",
       "source_basis": "Published via a secondary index",
       "source_url": "https://logconference.org/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
+      "acronym": "LLM",
+      "categories": [
+        "AI & machine learning",
+        "Data & databases"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-17T14:25:15Z",
+        "external_id": "ACM.org/TheWebConf/2027/Workshop/AgentDM",
+        "last_seen_at": "2026-12-17T14:25:15Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-10",
+      "event_start": "2027-05-10",
+      "event_type": "Workshop",
+      "id": "discovered-llm-2027-415d22bd06",
+      "indexing": "",
+      "location": "Dublin, Ireland",
+      "mode": "In person",
+      "name": "The First Workshop on Structured Data Mining with LLM Agents",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://agentdm-workshop.github.io/",
       "topics": [
         "Peer-reviewed research"
       ]
