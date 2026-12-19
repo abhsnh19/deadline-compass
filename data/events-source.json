@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 647,
+  "event_count": 651,
   "events": [
     {
       "acronym": "AMTSO",
@@ -20703,6 +20703,46 @@
       ]
     },
     {
+      "acronym": "AccessAgent",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-19T13:17:00Z",
+        "external_id": "ACM.org/TheWebConf/2027/Workshop/AccessAgent",
+        "last_seen_at": "2026-12-19T13:17:00Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-10",
+      "event_start": "2027-05-10",
+      "event_type": "Academic conference",
+      "id": "discovered-accessagent-2027-f11d6c23ca",
+      "indexing": "",
+      "location": "Dublin, Ireland",
+      "mode": "In person",
+      "name": "AccessAgent: Accessibility for the Agentic Web",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://accessagent.github.io/WebConf2027.AccessAgent",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "EAAMO",
       "categories": [
         "Other"
@@ -21027,7 +21067,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21219,7 +21259,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21451,7 +21491,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21491,7 +21531,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21572,7 +21612,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "rjZIxn",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21838,7 +21878,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -22222,7 +22262,7 @@
       "discovery": {
         "discovered_at": "2026-12-17T14:25:15Z",
         "external_id": "34dIqD",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23293,7 +23333,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23615,7 +23655,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23808,7 +23848,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23921,7 +23961,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23981,6 +24021,46 @@
       "source_url": "https://pixelforgejam.org/",
       "topics": [
         "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "PopularArts",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-19T13:17:00Z",
+        "external_id": "populararts.org/PAC/2027/Conference",
+        "last_seen_at": "2026-12-19T13:17:00Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-09-02",
+      "event_start": "2027-09-02",
+      "event_type": "Academic conference",
+      "id": "discovered-populararts-2027-e50e889c0f",
+      "indexing": "",
+      "location": "Atlanta, Georgia",
+      "mode": "In person",
+      "name": "Popular Arts Conference 2027",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://populararts.org/2027-cfp",
+      "topics": [
+        "Peer-reviewed research"
       ]
     },
     {
@@ -24173,7 +24253,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24534,7 +24614,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24766,7 +24846,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-17T14:25:15Z",
+        "last_seen_at": "2026-12-19T13:17:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24786,6 +24866,46 @@
       "source_url": "https://hack.telost.org/",
       "topics": [
         "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "AV",
+      "categories": [
+        "AI & machine learning"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-19T13:17:00Z",
+        "external_id": "SAIV/2027/Conference",
+        "last_seen_at": "2026-12-19T13:17:00Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-10-31",
+      "event_start": "2027-10-31",
+      "event_type": "Academic conference",
+      "id": "discovered-av-2027-320b766173",
+      "indexing": "",
+      "location": "London, UK",
+      "mode": "In person",
+      "name": "The 10th International Symposium on AI Verification",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://aiverification.org/2027",
+      "topics": [
+        "Peer-reviewed research"
       ]
     },
     {
@@ -24824,6 +24944,46 @@
       "organization_group": "OpenReview",
       "source_basis": "Published via a secondary index",
       "source_url": "https://noisy-text.github.io/2027",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
+      "acronym": "IEEE",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-19T13:17:00Z",
+        "external_id": "IEEE.org/ICHI/2027/Conference_Regular_Track",
+        "last_seen_at": "2026-12-19T13:17:00Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-21",
+      "event_start": "2027-06-21",
+      "event_type": "Academic conference",
+      "id": "discovered-ieee-2027-110362e250",
+      "indexing": "",
+      "location": "Washington, DC",
+      "mode": "In person",
+      "name": "The 15th IEEE International Conference on Healthcare Informatics Regular Track",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://ichi2027.github.io/ICHI2027",
       "topics": [
         "Peer-reviewed research"
       ]
