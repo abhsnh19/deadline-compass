@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 651,
+  "event_count": 655,
   "events": [
     {
       "acronym": "AMTSO",
@@ -20663,6 +20663,46 @@
       ]
     },
     {
+      "acronym": "SIGKDD",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-22T15:02:21Z",
+        "external_id": "KDD.org/2027/Blue_Sky_Ideas_Track",
+        "last_seen_at": "2026-12-22T15:02:21Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-08-01",
+      "event_start": "2027-08-01",
+      "event_type": "Academic conference",
+      "id": "discovered-sigkdd-2027-bdb6699411",
+      "indexing": "",
+      "location": "San Jose, CA, USA",
+      "mode": "In person",
+      "name": "33rd SIGKDD Conference on Knowledge Discovery and Data Mining, 2026 - Blue Sky Ideas Track",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://kdd2027.kdd.org/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "Hacks",
       "categories": [
         "Open source & community"
@@ -20720,7 +20760,7 @@
       "discovery": {
         "discovered_at": "2026-12-19T13:17:00Z",
         "external_id": "ACM.org/TheWebConf/2027/Workshop/AccessAgent",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -21067,7 +21107,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21259,7 +21299,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21491,7 +21531,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21531,7 +21571,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -21878,7 +21918,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -22262,7 +22302,7 @@
       "discovery": {
         "discovered_at": "2026-12-17T14:25:15Z",
         "external_id": "34dIqD",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23333,7 +23373,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:24:50Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23655,7 +23695,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23848,7 +23888,7 @@
       "discovery": {
         "discovered_at": "2026-11-16T17:05:36Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -23961,7 +24001,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24236,6 +24276,46 @@
       ]
     },
     {
+      "acronym": "SREILM",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-22T15:02:21Z",
+        "external_id": "REIL/2027/Seminar",
+        "last_seen_at": "2026-12-22T15:02:21Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-30",
+      "event_start": "2027-03-30",
+      "event_type": "Academic conference",
+      "id": "discovered-sreilm-2027-7c2dcc5359",
+      "indexing": "",
+      "location": "Tübingen",
+      "mode": "In person",
+      "name": "Seminar for Robust Evaluation and Interpretability of Language Models",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://moodle.zdv.uni-tuebingen.de/course/view.php?id=1712",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "SH",
       "categories": [
         "Open source & community"
@@ -24253,7 +24333,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24393,6 +24473,46 @@
       "source_url": "https://www.sierrahacks.tech/",
       "topics": [
         "Student hackathons"
+      ]
+    },
+    {
+      "acronym": "SIGHAN",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-22T15:02:21Z",
+        "external_id": "aclweb.org/ACL/2027/Workshop/SIGHAN",
+        "last_seen_at": "2026-12-22T15:02:21Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-08-20",
+      "event_start": "2027-08-20",
+      "event_type": "Academic conference",
+      "id": "discovered-sighan-2027-a89ca4c5fb",
+      "indexing": "",
+      "location": "Kyoto, Japan",
+      "mode": "In person",
+      "name": "SIGHAN 2027: Diversifying Chinese Language Processing",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://sighan-dclp.github.io/",
+      "topics": [
+        "Peer-reviewed research"
       ]
     },
     {
@@ -24614,7 +24734,7 @@
       "discovery": {
         "discovered_at": "2026-12-08T19:34:36Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24846,7 +24966,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-19T13:17:00Z",
+        "last_seen_at": "2026-12-22T15:02:21Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -25304,6 +25424,46 @@
       "organization_group": "OpenReview",
       "source_basis": "Published via a secondary index",
       "source_url": "https://logconference.org/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
+      "acronym": "LMS",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-22T15:02:21Z",
+        "external_id": "coling-iccl.org/COLING/2027/Workshop/LaMoS",
+        "last_seen_at": "2026-12-22T15:02:21Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-13",
+      "event_start": "2027-05-13",
+      "event_type": "Workshop",
+      "id": "discovered-lms-2027-e41b662df5",
+      "indexing": "",
+      "location": "Macau, China",
+      "mode": "In person",
+      "name": "The First Workshop on Language Models in Society: Understanding and Measuring Real-World Impact",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://lamos-workshop.github.io/",
       "topics": [
         "Peer-reviewed research"
       ]
